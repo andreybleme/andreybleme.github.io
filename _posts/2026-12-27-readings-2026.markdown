@@ -14,6 +14,8 @@ To keep up the practice of writing about the good stuff I have read throughout t
 
 An emotional family saga that made me reflect a lot on my own family relationships. I started reading this one after casually seeing it trending on Goodreads when I was also looking for different stuff to read aside from my “read later” shelf.
 
+<img src="https://raw.githubusercontent.com/andreybleme/andreybleme.github.io/master/assets/img/book-napolitano.jpg" alt="Hello Beautiful by Ann Napolitano" title="Hello Beautiful" width="230" height="300" style="object-fit: contain;" />
+
 The characters feel like lifelong friends. They each have their own point of view on some common family dynamics, which makes it super easy to connect with them. You have one sister who is an ambitious high achiever and another who is a dreamer with an idealized view of everything. They are both dealing with an introverted partner who feels invisible everywhere. Everything changes after an unexpected family event, and they need to rediscover their place in the world and what they mean to each other as a family.
 
 As the story develops, the tone gets dark and even a bit depressing, but I liked how balanced the narrative is, so you don’t get too tired of reading about so much suffering. The ending is super emotional and the book was super pleasant to read. Even though it’s full of contemporary romance clichés, I enjoyed this one a lot.
@@ -21,6 +23,8 @@ As the story develops, the tone gets dark and even a bit depressing, but I liked
 ## What We Talk About When We Talk About Love - Raymond Carver
 
 This is a collection of short stories by Raymond Carver, a writer from the US who was famous in the 70s. I really like reading short stories and bought this one instantly after seeing another author I like a lot, Tim Wu, recommend it.
+
+<img src="https://raw.githubusercontent.com/andreybleme/andreybleme.github.io/master/assets/img/book-carver.jpg" alt="What We Talk About When We Talk About Love by Raymond Carver" title="What We Talk About When We Talk About Love" width="230" height="300" style="object-fit: contain;" />
 
 There’s something about the stories in this book that makes me feel nostalgic. They mostly talk about ordinary day-to-day stuff that happens to people, and most of the time it ends up going nowhere. Still, they are very emotional. Each story delivers a different feeling. Some are sad, others hilarious, and others just make you think about daily life stuff that goes mostly unnoticed. A person waking up in the middle of the night and going outside to see the sky, for example.
 
@@ -30,6 +34,8 @@ The characters feel vivid, and the stories are good companions for 15–20-minut
 
 This was the book that impacted me the most in 2026. I heard about J. J. Benítez a few years ago from a friend who said “Operation Trojan Horse” was really good, but I never took the time to actually read it. I was looking for a book written in Spanish to practice the language and thought this would be a perfect fit: a historical sci-fi novel about the last days of Jesus in historical Palestine.
 
+<img src="https://raw.githubusercontent.com/andreybleme/andreybleme.github.io/master/assets/img/book-benitez.jpg" alt="Jerusalén by J. J. Benítez" title="Jerusalén" width="230" height="300" style="object-fit: contain;" />
+
 There’s a whole nerdy background about the operation that allowed the main character to travel back in time to watch the last days of Jesus, but to me, that’s just a small detail. The impressive thing about this book is the author’s interpretation of how and why things happened in the last days before Jesus was crucified. The motivation that led Judas to betray Jesus, Jesus’ friendship with Lazarus, and the political context that likely led to such a big event are all presented from such a highly opinionated point of view that it’s impossible not to get drawn in.
 
 If you’re into historical fiction, history, and maybe even religion, that’s a must-read. I personally don’t care that much about the correctness of the facts from a theological point of view, and I know people who study the Bible may have strong opinions about Benítez’s books. But that only makes the reading experience even more interesting. It was the biggest reading surprise of the year.
@@ -38,11 +44,15 @@ If you’re into historical fiction, history, and maybe even religion, that’s 
 
 Another classic I had heard a lot about and decided to take a look at this year. It tells the story of a guy who committed a crime days after losing his mother and all of a sudden had to face the consequences of his actions. It’s a short book I remember finishing in just a few days, but also one of those I think will stay with me for a long time.
 
+<img src="https://raw.githubusercontent.com/andreybleme/andreybleme.github.io/master/assets/img/book-camus.jpg" alt="The Outsider by Albert Camus" title="The Outsider" width="230" height="300" style="object-fit: contain;" />
+
 The main character simply refuses to conform to social norms in the way he chooses to live his own life. Because of that, the narrative has a weird, flat voice that makes it even more uncomfortable to follow his reactions to the events that happen to him and the people around him. That’s of course intentional, and a big part of why this book is so remarkable to many.
 
 ## The Book of Night Women - Marlon James
 
 That’s another work of historical fiction about a girl who is born into slavery on a Jamaican sugar plantation in the eighteenth century. At her birth, the enslaved women around her quickly notice a dark power in her that causes fear but can also help change things.
+
+<img src="https://raw.githubusercontent.com/andreybleme/andreybleme.github.io/master/assets/img/book-james.jpg" alt="The Book of Night Women by Marlon James" title="The Book of Night Women" width="230" height="300" style="object-fit: contain;" />
 
 As you can imagine, a work of historical fiction about the lives of enslaved people living on a plantation in Jamaica involves a lot of suffering. Of course, the whole story develops around other things too, like the politics and historical events that led to the big Jamaican revolt in the 1800s, but the amount of suffering and violence described can be a bit too much for some people. I remember discussing this at the book club meeting, and that was the consensus among the group.
 
@@ -54,6 +64,8 @@ In spite of the graphic content, I enjoyed reading this a lot. There were moment
 
 I was told this was a good book for getting to know the sociological style of autofiction used by writers like Annie Ernaux, Édouard Louis, and Emmanuel Carrère. I liked it, and I think I understand what people like about this writing style: it allows readers to connect with the author’s life story and the marks of class division.
 
+<img src="https://raw.githubusercontent.com/andreybleme/andreybleme.github.io/master/assets/img/book-ernaux.jpg" alt="A Man's Place by Annie Ernaux" title="A Man's Place" width="230" height="300" style="object-fit: contain;" />
+
 I liked how she portrays the class division between her and her father as a silent, everyday distance that grows between them out of language, habits, and unspoken shame, rather than through super clichéd dramatic conflicts. The fear of judgment, the differences in aesthetic taste, and even the ideas about leisure she developed as an “educated” middle-class person stand in huge contrast to the modest way her working-class parents lived.
 
 It feels a bit weird to me, though, that a person would expose so much about their own life to tell a story like this. But I liked it and want to read more books by her in the future.
@@ -62,11 +74,15 @@ It feels a bit weird to me, though, that a person would expose so much about the
 
 Bought this after seeing Jason Fried talk about this book for years. I think Jason and his partner at 37signals, DHH, are both great writers and they know how to tell a story, so I thought I would like this one more than I actually did.
 
+<img src="https://raw.githubusercontent.com/andreybleme/andreybleme.github.io/master/assets/img/book-klinkenborg.png" alt="Several Short Sentences About Writing by Verlyn Klinkenborg" title="Several Short Sentences About Writing" width="230" height="300" style="object-fit: contain;" />
+
 There’s good advice and valuable exercises in this book, but, ironically, it’s way too long. The author is funny and arrogant, which I liked and which made the book interesting to read, but the arguments are too repetitive and I got tired of reading it about halfway through.
 
 ## Quarterlife - Devika Rege
 
 My first-ever book by an Indian author, so I felt like a total outsider reading this one. But I guess that’s the idea when you find such a different book to read: to be introduced to different contexts and worldviews.
+
+<img src="https://raw.githubusercontent.com/andreybleme/andreybleme.github.io/master/assets/img/book-rege.jpg" alt="Quarterlife by Devika Rege" title="Quarterlife" width="230" height="300" style="object-fit: contain;" />
 
 The book talks about the changes in the Indian political landscape through the lens of four young characters. The narrative choice is interesting: each character narrates a chapter, so you get their perspectives as the story develops. The problem for me is that they sometimes feel too stereotyped. The liberal Westernized girl and the radical left-wing teenager are examples of archetypes that bothered me a bit while reading this. I felt like the characters could have been better developed, and their backstories could have been laid out in a more subtle way instead of being so in-your-face. It was an interesting read, though. I learned a lot about India reading this book and I hope I can read other Indian authors in the future.
 
